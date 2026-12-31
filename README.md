@@ -50,3 +50,5 @@
 统计 60 秒内同一 IP 的连接频率
 超过 15 次阈值自动封锁该 IP
 有效防御端口扫描、暴力破解等攻击行为
+联系官方：BiliBili：JZYStadio官方
+JZY安全官方入口：https://jzysecurity.pages.dev
